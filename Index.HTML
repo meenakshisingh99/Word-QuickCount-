@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word & Character Counter + Keyword Density</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Word & Character Counter</h1>
+    <p class="subtitle">Paste or type your text below to check counts, reading time, and top keywords.</p>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <span id="wordCount" class="stat-number">0</span>
+        <span class="stat-label">Words</span>
+      </div>
+      <div class="stat-box">
+        <span id="charCount" class="stat-number">0</span>
+        <span class="stat-label">Characters</span>
+      </div>
+      <div class="stat-box">
+        <span id="charNoSpaceCount" class="stat-number">0</span>
+        <span class="stat-label">No Spaces</span>
+      </div>
+      <div class="stat-box">
+        <span id="sentenceCount" class="stat-number">0</span>
+        <span class="stat-label">Sentences</span>
+      </div>
+      <div class="stat-box">
+        <span id="readTime" class="stat-number">0 min</span>
+        <span class="stat-label">Read Time</span>
+      </div>
+    </div>
+
+    <textarea id="textInput" placeholder="Start typing or paste your article, essay, or social post here..."></textarea>
+
+    <div class="button-row">
+      <button id="copyBtn" class="btn primary">Copy Text</button>
+      <button id="clearBtn" class="btn secondary">Clear Text</button>
+    </div>
+
+    <div class="keyword-section">
+      <h2>Top Keyword Density</h2>
+      <p class="hint">Common filler words (like "the", "and", "is") are automatically filtered out.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Keyword</th>
+            <th>Count</th>
+            <th>Density (%)</th>
+          </tr>
+        </thead>
+        <tbody id="keywordTableBody">
+          <tr>
+            <td colspan="3" class="empty-msg">Type or paste text above to see keyword density.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
